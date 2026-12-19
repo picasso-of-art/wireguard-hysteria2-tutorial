@@ -1,0 +1,23 @@
+server: 203.0.113.10:8443
+
+auth: "<AUTH_PASS>"
+
+tls:
+  sni: vpn.example.com
+  insecure: true
+  pinSHA256: "<HEX_PIN_64>"
+
+obfs:
+  type: salamander
+  salamander:
+    password: "<OBFS_PASS>"
+
+bandwidth:
+  up: 15 mbps
+  down: 40 mbps
+
+socks5:
+  listen: 127.0.0.1:1080
+
+http:
+  listen: 127.0.0.1:8080

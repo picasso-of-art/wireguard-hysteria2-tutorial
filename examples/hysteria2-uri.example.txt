@@ -1,0 +1,1 @@
+hysteria2://<AUTH_PASS>@203.0.113.10:8443/?sni=vpn.example.com&obfs=salamander&obfs-password=<OBFS_PASS>&insecure=1&pinSHA256=<HEX_PIN_64>#Node-Name

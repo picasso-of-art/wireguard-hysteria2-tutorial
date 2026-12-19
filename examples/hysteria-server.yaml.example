@@ -1,0 +1,30 @@
+listen: :8443
+
+tls:
+  cert: /etc/hysteria/cert.pem
+  key: /etc/hysteria/key.pem
+
+auth:
+  type: password
+  password: "<AUTH_PASS>"
+
+obfs:
+  type: salamander
+  salamander:
+    password: "<OBFS_PASS>"
+
+bandwidth:
+  up: 100 mbps
+  down: 500 mbps
+
+masquerade:
+  type: proxy
+  proxy:
+    url: https://example.com/
+    rewriteHost: true
+
+quic:
+  initStreamReceiveWindow: 8388608
+  maxStreamReceiveWindow: 8388608
+  initConnReceiveWindow: 20971520
+  maxConnReceiveWindow: 20971520
