@@ -229,4 +229,4 @@ curl ifconfig.me
 
 ## 许可证
 
-建议在发布仓库时添加 `LICENSE`（例如 MIT 或 Apache-2.0）。本文档内容可按你选择的许可证发布。
+本项目采用 **MIT License**，详见 [LICENSE](LICENSE)。
